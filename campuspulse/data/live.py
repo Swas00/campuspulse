@@ -23,7 +23,7 @@ import pandas as pd
 import requests
 
 IST = ZoneInfo("Asia/Kolkata")
-CACHE_DIR = Path(__file__).parent / ".cache"
+CACHE_DIR = Path(__file__).resolve().parents[2] / ".cache"      # <project>/.cache
 LIVE_TTL = 300          # seconds a successful fetch is reused
 FAIL_TTL = 45           # seconds before retrying after a failed fetch
 

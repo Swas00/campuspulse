@@ -7,9 +7,9 @@ from html import escape
 
 import pandas as pd
 
-from campus_data import Activity
-from theme import tone
-from engine import (Alert, aqi_band, pulse_band, uv_band, verdict, wbgt_band, weather_text)
+from campuspulse.data.reference import Activity
+from campuspulse.ui.theme import tone
+from campuspulse.core.engine import (Alert, aqi_band, pulse_band, uv_band, verdict, wbgt_band, weather_text)
 
 NIGHT_HEADLINE = {"Prime": "A calm, clear night.", "Good": "A quiet night, mostly easy.", "Fair": "Night air, with a little care.",
                   "Poor": "Keep it short tonight.", "Severe": "Best to stay in tonight."}

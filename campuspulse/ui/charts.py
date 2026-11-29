@@ -6,8 +6,8 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from campus_data import ACTIVITIES
-from engine import AQI_BANDS, POLLUTANT_LABEL, WHO, aqi_band, pulse_band
+from campuspulse.data.reference import ACTIVITIES
+from campuspulse.core.engine import AQI_BANDS, POLLUTANT_LABEL, WHO, aqi_band, pulse_band
 
 FONT = dict(family="Instrument Sans, system-ui, sans-serif", color="#9AA7C4", size=12)
 MONO = "JetBrains Mono, ui-monospace, monospace"

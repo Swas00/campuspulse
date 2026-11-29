@@ -13,7 +13,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from campus_data import ACTIVITIES, ZONES, Activity, Profile, Zone
+from campuspulse.data.reference import ACTIVITIES, ZONES, Activity, Profile, Zone
 
 # --------------------------------------------------------------------------
 # Reference scales
